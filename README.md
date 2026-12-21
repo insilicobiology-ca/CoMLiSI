@@ -58,6 +58,8 @@
         <li><a href="#built-with">Built With</a></li>
       </ul>
     </li>
+    <li><a href="#key-features">Key Features</a></li>
+    
     <li>
       <a href="#getting-started">Getting Started</a>
       <ul>
@@ -78,25 +80,9 @@
 ---
 
 
-
 <!-- ABOUT CoMLiSI -->
 ## About CoMLiSI
-
-[![Product Name Screen Shot][product-screenshot]]
-
-Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of reading RCSB Protein Data Bank (PDB) and Gromacs (GRO) formatted files containing all-atom representations of lipid structures for molecular dynamics (MD) simulations, identifying structural features of these lipid structures, and highlighting any structural discrepancies within. The software is part of the In Silico Biology suite, and can be found at [InSilicoBiology/CoMLiSI](https://www.insilicobiology.ca/shiny/CoMLiSI/).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-<!-- Key Features -->
 ## Key Features
-- Feature one
-- Feature two
-- Feature three
-
-
-<!-- COMLISI UPDATES -->
 ## CoMLiSI Recent Updates
 
 Any updates to CoMLiSI will be listed here. Stay tuned!
