@@ -15,10 +15,11 @@
 [![Live App][CoMLiSI-shield]][CoMLiSI-url]
 [![License][license-shield]][license-url]
 [![DOI][DOI-shield]][DOI-URL]
-[![Latest_Version][version-shield]][version-url]
+![Latest_Version][version-shield]
 [![Issues][issues-shield]][issues-url]
 [![Contributors][contributors-shield]][contributors-url]
 [![Stargazers][stars-shield]][stars-url]
+![Status][status-shield]
 
 
 <!-- PROJECT LOGO -->
@@ -74,6 +75,8 @@
   </ol>
 </details>
 
+---
+
 
 
 <!-- ABOUT CoMLiSI -->
@@ -104,7 +107,7 @@ Any updates to CoMLiSI will be listed here. Stay tuned!
 <!-- GETTING STARTED -->
 ## Getting Started
 
-CoMLiSI can be freely accessed on our [![Live App][CoMLiSI-shield]][CoMLiSI-url], or can be downloaded and installed locally.
+CoMLiSI can be freely accessed on our [live app][CoMLiSI-url], or can be downloaded and installed locally.
 
 To get CoMLiSI setup locally, follow these steps:
 
@@ -281,6 +284,9 @@ For other inquiries, please <a href="insilicobiology.ca@gmail.com">email us</a>.
 
 If you use CoMLiSI in your work, please cite us:
 
+McDowell GSV, Surenra A, Alkassir Q, Salem D, Cuperlovic-Culf M. XXXX
+
+
 **Citation Coming Soon**
 
 
@@ -288,8 +294,234 @@ If you use CoMLiSI in your work, please cite us:
 <!-- LICENSE -->
 ## License
 
-CoMLiSI is distributed under the [?GNU]()
-Distributed under the project_license. See `LICENSE.txt` for more information.
+CoMLiSI is distributed under the ***GNU General Public License v3***. See [`LICENSE.txt`](LICENSE.md) for more information.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
+
+
+---
+
+
+<!-- ABOUT CoMLiSI -->
+## About CoMLiSI
+
+[![Product Name Screen Shot][product-screenshot]]
+
+Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of reading RCSB Protein Data Bank (PDB) and Gromacs (GRO) formatted files containing all-atom representations of lipid structures for molecular dynamics (MD) simulations, identifying structural features of these lipid structures, and highlighting any structural discrepancies within. The software is part of the In Silico Biology suite, and can be found at [InSilicoBiology/CoMLiSI](https://www.insilicobiology.ca/shiny/CoMLiSI/).
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+<!-- Key Features -->
+## Key Features
+- Feature one
+- Feature two
+- Feature three
+
+
+<!-- COMLISI UPDATES -->
+## CoMLiSI Recent Updates
+
+Any updates to CoMLiSI will be listed here. Stay tuned!
+
+
+
+
+<!-- GETTING STARTED -->
+## Getting Started
+
+CoMLiSI can be freely accessed on our [live app][CoMLiSI-url], or can be downloaded and installed locally.
+
+To get CoMLiSI setup locally, follow these steps:
+
+
+### Prerequisites
+
+CoMLiSI requires prior installation of:
+- a Conda distribution with access to the conda-forge channel
+- R
+- Python 3.12
+
+### Installation
+
+1. Clone the repo
+  ```sh
+  git clone https://github.com/insilicobiology-ca/CoMLiSI.git
+  ```
+  or via the web URL.
+  
+2. Install the Conda environment
+  ```bash
+  conda create --file comlisi_environment.yml --name comlisi_env
+  ```
+3. Enter your Conda environment path in the R Shiny app
+
+In the files app.R and LipitTab_functions.R, find the lines (should be approximately lines 71, 72 in app.R, and lines 3,4 in LipidTab_functions.R):
+   
+   ```R
+   Sys.setenv(RETICULATE_PYTHON...
+   use_condaenv(...
+   ```
+and add the path to your conda environment.
+For windows, it might be in your AppData, similar to:
+
+   ```R
+   Sys.setenv(RETICULATE_PYTHON = "C:/Users/<USERNAME>/AppData/Local/anaconda3/envs/comlisi_env/python.exe")
+   use_condaenv("C:/Users/<USERNAME>/AppData/Local/anaconda3/envs/comlisi_env/python.exe")
+   ```
+
+4. Install required R libraries
+
+in R, run the following code:
+
+  ```R
+  packages <- c("bsicons", "bslib", "DT", "ggplot2", "gridExtra", "NGLVieweR", "plotly", "plyr", "reticulate", "rjson", "shiny", "shinydashboard", "stringr", "waiter", "zip")
+  missing_packages <- packages[!(packages %in% installed.packages()[, "Package"])]
+
+  if (length(missing_packages) > 0) {
+    install.packages(missing_packages)
+  }
+  ```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+### Built With
+
+CoMLiSI was built as a web application with an RShiny front end, and a Python back end. 
+
+The following packages were used in the construction and running of the program:
+
+**Frontend & Interactive Visualization (R)**
+* [R](https://r-project.org)
+* [Shiny](https://posit.co)
+* [shinydashboard](https://rstudio.github.io/shinydashboard/)
+* [bslib](https://rstudio.github.io/bslib/)
+* [NGLVieweR](https://github.com/nvelden/NGLVieweR)
+* [Plotly](https://plotly.com)
+* [plyr](https://cran.rstudio.com)
+* [ggplot2](https://tidyverse.org)
+* [gridExtra](https://cran.rstudio.com)
+* [DT](https://rstudio.github.io/DT/)
+* [reticulate](https://rstudio.github.io/reticulate/)
+
+**Backend & Structural Analysis (Python)**
+* [Python](https://python.org)
+* [Biopython](https://biopython.org)
+* [MDAnalysis](https://mdanalysis.org)
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+<!-- USAGE EXAMPLES -->
+## Usage
+
+Coming Soon.
+
+<!-- 
+Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
+
+_For more examples, please refer to the [Documentation](https://example.com)_
+-->
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
+<!-- EXAMPLE DATA -->
+## Example Data
+
+Example datasets, ranging from an individual lipid, to a membrane system containing a protein, balancing ions and water molecules, are available at [`example_data/`](example_data).
+
+Please see the [Data Readme](example_data_readme.md) for details.
+
+
+
+
+
+<!-- CONTRIBUTING -->
+## Contributing
+
+If you have a suggestion to improve CoMLiSI, please fork the repo and create a pull request. You can also open an issue with the tag "enhancement".
+
+Thank you very much for any and all input!
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Top contributors:
+
+<a href="https://github.com/insilicobiology-ca/CoMLiSI/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=insilicobiology-ca/CoMLiSI" alt="contrib.rocks image" />
+</a>
+
+
+
+
+<!-- ROADMAP -->
+## Roadmap
+
+Future updates will be posted here.
+
+<!-- - [ ] Upload example data
+- [ ] Feature 2
+- [ ] Feature 3
+    - [ ] Nested Feature -->
+
+See the [open issues](https://github.com/insilicobiology-ca/CoMLiSI/issues) for a full list of proposed features (and known issues).
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- CONTACT -->
+## Contact
+
+If you found a bug, please submit a bug report using <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=bug&template=bug-report---.md">the bug report</a>.
+
+For other inquiries, please <a href="insilicobiology.ca@gmail.com">email us</a>.
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- ACKNOWLEDGMENTS -->
+<!-- ## Acknowledgments
+
+* []()
+* []()
+* []()
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p> -->
+
+
+
+<!-- CITE US -->
+## Cite Us
+
+If you use CoMLiSI in your work, please cite us:
+
+McDowell GSV, Surenra A, Alkassir Q, Salem D, Cuperlovic-Culf M. XXXX
+
+
+**Citation Coming Soon**
+
+
+
+<!-- LICENSE -->
+## License
+
+CoMLiSI is distributed under the ***GNU General Public License v3***. See [`LICENSE.txt`](LICENSE.md) for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -307,133 +539,74 @@ Matlab code used for publication and complimet.ca/sidco+ site Provided files wer
 
 ***
 
-# Editing this README
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Graeme SV McDowell, Anuradha Surendra, Qassim Alkassir, Danny Salem, Steffany AL Bennett, Miroslava Čuperlović-Culf
-
-## License
-For open source projects, say how it is licensed.
 
 ## Project status
 Currently being developed/refined. In preparation for publication, thus some code fixing is 
 
 
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
 
 
 
 
 
-
-<!-- Improved compatibility of back to top link: See: https://github.com/othneildrew/Best-README-Template/pull/73 -->
-<a id="readme-top"></a>
-<!--
-*** Thanks for checking out the Best-README-Template. If you have a suggestion
-*** that would make this better, please fork the repo and create a pull request
-*** or simply open an issue with the tag "enhancement".
-*** Don't forget to give the project a star!
-*** Thanks again! Now go create something AMAZING! :D
--->
+[![DOI][DOI-shield]][DOI-URL]
+[![Latest_Version][version-shield]]
 
 
 
-<!-- PROJECT SHIELDS -->
-<!--
-*** I'm using markdown "reference style" links for readability.
-*** Reference links are enclosed in brackets [ ] instead of parentheses ( ).
-*** See the bottom of this document for the declaration of the reference variables
-*** for contributors-url, forks-url, etc. This is an optional, concise syntax you may use.
-*** https://www.markdownguide.org/basic-syntax/#reference-style-links
--->
-[![Contributors][contributors-shield]][contributors-url]
-[![Forks][forks-shield]][forks-url]
-[![Stargazers][stars-shield]][stars-url]
-[![Issues][issues-shield]][issues-url]
-[![project_license][license-shield]][license-url]
-[![LinkedIn][linkedin-shield]][linkedin-url]
-
-
-
-
-[![Live App][CoMLiSI-shield]][CoMLiSI-url]
-
-
-
-
-
-
-<!-- GETTING STARTED -->
-## Getting Started
+https://github.com/insilicobiology-ca/CoMLiSI/edit/main/README.md
 
 
 <!-- MARKDOWN LINKS & IMAGES -->
 <!-- https://www.markdownguide.org/basic-syntax/#reference-style-links -->
-[contributors-shield]: https://img.shields.io/github/contributors/github_username/repo_name.svg?style=for-the-badge
-[contributors-url]: https://github.com/github_username/repo_name/graphs/contributors
-[forks-shield]: https://img.shields.io/github/forks/github_username/repo_name.svg?style=for-the-badge
-[forks-url]: https://github.com/github_username/repo_name/network/members
-[stars-shield]: https://img.shields.io/github/stars/github_username/repo_name.svg?style=for-the-badge
-[stars-url]: https://github.com/github_username/repo_name/stargazers
-[issues-shield]: https://img.shields.io/github/issues/github_username/repo_name.svg?style=for-the-badge
-[issues-url]: https://github.com/github_username/repo_name/issues
-[license-shield]: https://img.shields.io/github/license/github_username/repo_name.svg?style=for-the-badge
-[license-url]: https://github.com/github_username/repo_name/blob/master/LICENSE.txt
-[linkedin-shield]: https://img.shields.io/badge/-LinkedIn-black.svg?style=for-the-badge&logo=linkedin&colorB=555
-[linkedin-url]: https://linkedin.com/in/linkedin_username
+[contributors-shield]: https://img.shields.io/github/contributors/insilicobiology-ca/CoMLiSI.svg?style=for-the-badge
+[contributors-url]: https://github.com/insilicobiology-ca/CoMLiSI/graphs/contributors
+[stars-shield]: https://img.shields.io/github/stars/insilicobiology-ca/CoMLiSI.svg?style=for-the-badge
+[stars-url]: https://github.com/insilicobiology-ca/CoMLiSI/stargazers
+[issues-shield]: https://img.shields.io/github/issues/insilicobiology-ca/CoMLiSI.svg?style=for-the-badge
+[issues-url]: https://github.com/insilicobiology-ca/CoMLiSI/issues
+[license-shield]: https://img.shields.io/github/license/insilicobiology-ca/CoMLiSI.svg?style=for-the-badge
+[license-url]: https://github.com/insilicobiology-ca/CoMLiSI/blob/master/LICENSE.md
+[CoMLiSI-shield]: https://img.shields.io/badge/Web_App-online-brightgreen?style=for-the-badge
+[CoMLiSI-url]: https://www.insilicobiology.ca/shiny/CoMLiSI/
+[status-shield]: https://img.shields.io/badge/Status-in_prep-blue?style=for-the-badge
+
+[version-shield]: https://img.shields.io/badge/Version-1.0-blue?style=for-the-badge
+[DOI-shield]: https://img.shields.io/badge/DOI-Coming_Soon-blue?style=for-the-badge
+[DOI-URL]: XXXX
+
+
+
+
+
+
 [product-screenshot]: images/screenshot.png
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
+
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/
+
 [React.js]: https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB
 [React-url]: https://reactjs.org/
+
 [Vue.js]: https://img.shields.io/badge/Vue.js-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D
 [Vue-url]: https://vuejs.org/
+
 [Angular.io]: https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white
 [Angular-url]: https://angular.io/
+
 [Svelte.dev]: https://img.shields.io/badge/Svelte-4A4A55?style=for-the-badge&logo=svelte&logoColor=FF3E00
 [Svelte-url]: https://svelte.dev/
+
 [Laravel.com]: https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white
 [Laravel-url]: https://laravel.com
+
 [Bootstrap.com]: https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white
 [Bootstrap-url]: https://getbootstrap.com
+
 [JQuery.com]: https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white
 [JQuery-url]: https://jquery.com 
+
 
 
 
