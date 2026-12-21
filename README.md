@@ -52,7 +52,7 @@
   <summary>Table of Contents</summary>
   <ol>
     <li>
-      <a href="#about-CoMLiSI">About CoMLiSI</a>
+      <a href="#about-comlisi">About CoMLiSI</a>
       <ul>
         <li><a href="#built-with">Built With</a></li>
       </ul>
@@ -65,6 +65,7 @@
       </ul>
     </li>
     <li><a href="#usage">Usage</a></li>
+    <li><a href="#example-data">Example Data</a></li>
     <li><a href="#roadmap">Roadmap</a></li>
     <li><a href="#contributing">Contributing</a></li>
     <li><a href="#license">License</a></li>
@@ -76,7 +77,6 @@
 
 
 <!-- ABOUT CoMLiSI -->
-<a id="about-CoMLiSI"></a>
 ## About CoMLiSI
 
 [![Product Name Screen Shot][product-screenshot]]
@@ -86,7 +86,7 @@ Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 ### Built With
-<a id="Built-with"></a>
+
 **Frontend & Interactive Visualization (R)**
 * [R](https://r-project.org)
 * [Shiny](https://posit.co)
@@ -94,7 +94,9 @@ Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of 
 * [bslib](https://rstudio.github.io/bslib/)
 * [NGLVieweR](https://github.com/nvelden/NGLVieweR)
 * [Plotly](https://plotly.com)
+* [plyr](https://cran.rstudio.com)
 * [ggplot2](https://tidyverse.org)
+* [gridExtra](https://cran.rstudio.com)
 * [DT](https://rstudio.github.io/DT/)
 * [reticulate](https://rstudio.github.io/reticulate/)
 
@@ -108,21 +110,162 @@ Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of 
 
 
 
+
+
+<!-- GETTING STARTED -->
+## Getting Started
+
+To get CoMLiSI setup locally, follow these steps:
+
+
+### Prerequisites
+
+CoMLiSI requires prior installation of:
+- a Conda distribution with access to the conda-forge channel
+- R
+- Python 3.12
+
+### Installation
+
+1. Clone the repo
+  ```sh
+  git clone https://github.com/insilicobiology-ca/CoMLiSI.git
+  ```
+  or via the web URL.
+  
+2. Install the Conda environment
+  ```bash
+  conda create --file comlisi_environment.yml --name comlisi_env
+  ```
+3. Enter your Conda environment path in the R Shiny app
+
+In the files app.R and LipitTab_functions.R, find the lines (should be approximately lines 71, 72 in app.R, and lines 3,4 in LipidTab_functions.R):
+   
+   ```R
+   Sys.setenv(RETICULATE_PYTHON...
+   use_condaenv(...
+   ```
+and add the path to your conda environment.
+For windows, it might be in your AppData, similar to:
+
+   ```R
+   Sys.setenv(RETICULATE_PYTHON = "C:/Users/<USERNAME>/AppData/Local/anaconda3/envs/comlisi_env/python.exe")
+   use_condaenv("C:/Users/<USERNAME>/AppData/Local/anaconda3/envs/comlisi_env/python.exe")
+   ```
+
+4. Install required R libraries
+
+in R, run the following code:
+
+  ```R
+  packages <- c("bsicons", "bslib", "DT", "ggplot2", "gridExtra", "NGLVieweR", "plotly", "plyr", "reticulate", "rjson", "shiny", "shinydashboard", "stringr", "waiter", "zip")
+  missing_packages <- packages[!(packages %in% installed.packages()[, "Package"])]
+
+  if (length(missing_packages) > 0) {
+    install.packages(missing_packages)
+  }
+  ```
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- USAGE EXAMPLES -->
+## Usage
+
+Coming Soon.
+
+<!-- 
+Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
+
+_For more examples, please refer to the [Documentation](https://example.com)_
+-->
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
+<!-- EXAMPLE DATA -->
+## Example Data
+
+Example datasets, ranging from an individual lipid, to a membrane system containing a protein, balancing ions and water molecules, are available at [`example_data/`](example_data).
+
+Please see the [Data Readme](example_data_readme.md) for details.
+
+
+<!-- ROADMAP -->
+## Roadmap
+
+- [ ] Feature 1
+- [ ] Feature 2
+- [ ] Feature 3
+    - [ ] Nested Feature
+
+See the [open issues](https://github.com/github_username/repo_name/issues) for a full list of proposed features (and known issues).
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- CONTRIBUTING -->
+## Contributing
+
+Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+
+If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
+Don't forget to give the project a star! Thanks again!
+
+1. Fork the Project
+2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the Branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+### Top contributors:
+
+<a href="https://github.com/github_username/repo_name/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=github_username/repo_name" alt="contrib.rocks image" />
+</a>
+
+
+
+<!-- LICENSE -->
+## License
+
+Distributed under the project_license. See `LICENSE.txt` for more information.
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- CONTACT -->
+## Contact
+
+Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
+
+Project Link: [https://github.com/github_username/repo_name](https://github.com/github_username/repo_name)
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+<!-- ACKNOWLEDGMENTS -->
+## Acknowledgments
+
+* []()
+* []()
+* []()
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
+
+
+
+
+
+
 # CoMLiSI
-
-Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of reading RCSB Protein Data Bank (PDB) and Gromacs (GRO) formatted files containing all-atom representations of lipid structures for molecular dynamics (MD) simulations, identifying structural features of these lipid structures, and highlighting any structural discrepancies within. The software is part of the In Silico Biology suite, and can be found at [InSilicoBiology/CoMLiSI](https://www.insilicobiology.ca/shiny/CoMLiSI/).
-
-
-
-
-
--atom representations of lipid structures, identifying structural features of these lipid structures, such as the presence and location of *cis* or *trans* bonds, or bonds with resonance structure, and highlighting any structural discrepancies
-
-the bonding pattern, and displaying the characteristics and location of double bonds, and highlight any structural abnormalities, to the user.
-
-The software is part of the Complimet Suite and can be found at [Complimet/CoMLiSI](https://www.complimet.ca/shiny/dev_site/CoMLiSI).
-
-
 
 
 
@@ -227,121 +370,6 @@ If you have run out of energy or time for your project, put a note at the top of
 
 <!-- GETTING STARTED -->
 ## Getting Started
-
-This is an example of how you may give instructions on setting up your project locally.
-To get a local copy up and running follow these simple example steps.
-
-### Prerequisites
-
-This is an example of how to list things you need to use the software and how to install them.
-* npm
-  ```sh
-  npm install npm@latest -g
-  ```
-
-### Installation
-
-1. Get a free API Key at [https://example.com](https://example.com)
-2. Clone the repo
-   ```sh
-   git clone https://github.com/github_username/repo_name.git
-   ```
-3. Install NPM packages
-   ```sh
-   npm install
-   ```
-4. Enter your API in `config.js`
-   ```js
-   const API_KEY = 'ENTER YOUR API';
-   ```
-5. Change git remote url to avoid accidental pushes to base project
-   ```sh
-   git remote set-url origin github_username/repo_name
-   git remote -v # confirm the changes
-   ```
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- USAGE EXAMPLES -->
-## Usage
-
-Use this space to show useful examples of how a project can be used. Additional screenshots, code examples and demos work well in this space. You may also link to more resources.
-
-_For more examples, please refer to the [Documentation](https://example.com)_
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ROADMAP -->
-## Roadmap
-
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-    - [ ] Nested Feature
-
-See the [open issues](https://github.com/github_username/repo_name/issues) for a full list of proposed features (and known issues).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTRIBUTING -->
-## Contributing
-
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
-
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
-
-1. Fork the Project
-2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the Branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-### Top contributors:
-
-<a href="https://github.com/github_username/repo_name/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=github_username/repo_name" alt="contrib.rocks image" />
-</a>
-
-
-
-<!-- LICENSE -->
-## License
-
-Distributed under the project_license. See `LICENSE.txt` for more information.
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- CONTACT -->
-## Contact
-
-Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
-
-Project Link: [https://github.com/github_username/repo_name](https://github.com/github_username/repo_name)
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
-<!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
-
-* []()
-* []()
-* []()
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
-
 
 
 <!-- MARKDOWN LINKS & IMAGES -->
