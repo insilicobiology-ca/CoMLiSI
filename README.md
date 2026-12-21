@@ -38,9 +38,9 @@
     <br />
     <a href="https://www.insilicobiology.ca/shiny/CoMLiSI/">Access Web App</a>
     &middot;
-    <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
+    <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=bug&template=bug-report---.md">Report a Bug</a>
     &middot;
-    <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
+    <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=enhancement&template=feature-request---.md">Request a Feature</a>
   </p>
 </div>
 
@@ -85,35 +85,26 @@ Computational Membrane Lipid Structure Inspector (CoMLiSI) is a tool capable of 
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
-### Built With
 
-**Frontend & Interactive Visualization (R)**
-* [R](https://r-project.org)
-* [Shiny](https://posit.co)
-* [shinydashboard](https://rstudio.github.io/shinydashboard/)
-* [bslib](https://rstudio.github.io/bslib/)
-* [NGLVieweR](https://github.com/nvelden/NGLVieweR)
-* [Plotly](https://plotly.com)
-* [plyr](https://cran.rstudio.com)
-* [ggplot2](https://tidyverse.org)
-* [gridExtra](https://cran.rstudio.com)
-* [DT](https://rstudio.github.io/DT/)
-* [reticulate](https://rstudio.github.io/reticulate/)
-
-**Backend & Structural Analysis (Python)**
-* [Python](https://python.org)
-* [Biopython](https://biopython.org)
-* [MDAnalysis](https://mdanalysis.org)
+<!-- Key Features -->
+## Key Features
+- Feature one
+- Feature two
+- Feature three
 
 
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
+<!-- COMLISI UPDATES -->
+## CoMLiSI Recent Updates
 
+Any updates to CoMLiSI will be listed here. Stay tuned!
 
 
 
 
 <!-- GETTING STARTED -->
 ## Getting Started
+
+CoMLiSI can be freely accessed on our [![Live App][CoMLiSI-shield]][CoMLiSI-url], or can be downloaded and installed locally.
 
 To get CoMLiSI setup locally, follow these steps:
 
@@ -169,6 +160,32 @@ in R, run the following code:
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
+### Built With
+
+CoMLiSI was built as a web application with an RShiny front end, and a Python back end. 
+
+The following packages were used in the construction and running of the program:
+
+**Frontend & Interactive Visualization (R)**
+* [R](https://r-project.org)
+* [Shiny](https://posit.co)
+* [shinydashboard](https://rstudio.github.io/shinydashboard/)
+* [bslib](https://rstudio.github.io/bslib/)
+* [NGLVieweR](https://github.com/nvelden/NGLVieweR)
+* [Plotly](https://plotly.com)
+* [plyr](https://cran.rstudio.com)
+* [ggplot2](https://tidyverse.org)
+* [gridExtra](https://cran.rstudio.com)
+* [DT](https://rstudio.github.io/DT/)
+* [reticulate](https://rstudio.github.io/reticulate/)
+
+**Backend & Structural Analysis (Python)**
+* [Python](https://python.org)
+* [Biopython](https://biopython.org)
+* [MDAnalysis](https://mdanalysis.org)
+
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 <!-- USAGE EXAMPLES -->
 ## Usage
@@ -193,27 +210,15 @@ Example datasets, ranging from an individual lipid, to a membrane system contain
 Please see the [Data Readme](example_data_readme.md) for details.
 
 
-<!-- ROADMAP -->
-## Roadmap
-
-- [ ] Feature 1
-- [ ] Feature 2
-- [ ] Feature 3
-    - [ ] Nested Feature
-
-See the [open issues](https://github.com/github_username/repo_name/issues) for a full list of proposed features (and known issues).
-
-<p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
 <!-- CONTRIBUTING -->
 ## Contributing
 
-Contributions are what make the open source community such an amazing place to learn, inspire, and create. Any contributions you make are **greatly appreciated**.
+If you have a suggestion to improve CoMLiSI, please fork the repo and create a pull request. You can also open an issue with the tag "enhancement".
 
-If you have a suggestion that would make this better, please fork the repo and create a pull request. You can also simply open an issue with the tag "enhancement".
-Don't forget to give the project a star! Thanks again!
+Thank you very much for any and all input!
 
 1. Fork the Project
 2. Create your Feature Branch (`git checkout -b feature/AmazingFeature`)
@@ -225,16 +230,24 @@ Don't forget to give the project a star! Thanks again!
 
 ### Top contributors:
 
-<a href="https://github.com/github_username/repo_name/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=github_username/repo_name" alt="contrib.rocks image" />
+<a href="https://github.com/insilicobiology-ca/CoMLiSI/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=insilicobiology-ca/CoMLiSI" alt="contrib.rocks image" />
 </a>
 
 
 
-<!-- LICENSE -->
-## License
 
-Distributed under the project_license. See `LICENSE.txt` for more information.
+<!-- ROADMAP -->
+## Roadmap
+
+Future updates will be posted here.
+
+<!-- - [ ] Upload example data
+- [ ] Feature 2
+- [ ] Feature 3
+    - [ ] Nested Feature -->
+
+See the [open issues](https://github.com/insilicobiology-ca/CoMLiSI/issues) for a full list of proposed features (and known issues).
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
@@ -243,25 +256,42 @@ Distributed under the project_license. See `LICENSE.txt` for more information.
 <!-- CONTACT -->
 ## Contact
 
-Your Name - [@twitter_handle](https://twitter.com/twitter_handle) - email@email_client.com
+If you found a bug, please submit a bug report using <a href="https://github.com/insilicobiology-ca/CoMLiSI/issues/new?labels=bug&template=bug-report---.md">the bug report</a>.
 
-Project Link: [https://github.com/github_username/repo_name](https://github.com/github_username/repo_name)
+For other inquiries, please <a href="insilicobiology.ca@gmail.com">email us</a>.
+
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 
 
 
 <!-- ACKNOWLEDGMENTS -->
-## Acknowledgments
+<!-- ## Acknowledgments
 
 * []()
 * []()
 * []()
+
+<p align="right">(<a href="#readme-top">back to top</a>)</p> -->
+
+
+
+<!-- CITE US -->
+## Cite Us
+
+If you use CoMLiSI in your work, please cite us:
+
+**Citation Coming Soon**
+
+
+
+<!-- LICENSE -->
+## License
+
+CoMLiSI is distributed under the [?GNU]()
+Distributed under the project_license. See `LICENSE.txt` for more information.
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
-
-
-
 
 
 
