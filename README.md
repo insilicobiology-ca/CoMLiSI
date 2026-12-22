@@ -26,7 +26,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/insilicobiology-ca/CoMLiSI">
-    <img src="images/logo.png" alt="Logo" width="80" height="80">
+    <img src="images/small_logo.png" alt="Logo" width="300" height="300">
   </a>
 
 <h3 align="center">CoMLiSI: Computational Membrane Lipid Structure Inspector</h3>
@@ -324,9 +324,9 @@ CoMLiSI is distributed under the ***GNU General Public License v3***. See [`LICE
 
 
 
+[![Product Name Screen Shot][product-screenshot]][small-logo]
 
-
-
+[small-logo]: images/small_logo.png
 [product-screenshot]: images/screenshot.png
 
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
