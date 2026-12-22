@@ -26,7 +26,7 @@
 <br />
 <div align="center">
   <a href="https://github.com/insilicobiology-ca/CoMLiSI">
-    <img src="images/small_logo.png" alt="Logo" width="300" height="300">
+    <img src="images/small_logo.png" alt="Logo" width="300">
   </a>
 
 <h3 align="center">CoMLiSI: Computational Membrane Lipid Structure Inspector</h3>
