@@ -322,10 +322,6 @@ CoMLiSI is distributed under the ***GNU General Public License v3***. See [`LICE
 [DOI-shield]: https://img.shields.io/badge/DOI-Coming_Soon-blue?style=for-the-badge
 [DOI-URL]: XXXX
 
-
-
-[![Product Name Screen Shot][product-screenshot]][small-logo]
-
 [small-logo]: images/small_logo.png
 [product-screenshot]: images/screenshot.png
 
