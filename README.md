@@ -213,7 +213,7 @@ _For more examples, please refer to the [Documentation](https://example.com)_
 
 Example datasets, ranging from an individual lipid, to a membrane system containing a protein, balancing ions and water molecules, are available at [`example_data/`](example_data).
 
-Please see the [Data Readme](example_data_readme.md) for details.
+Please see the [Data Readme](Data/datasets_explained.md) for details.
 
 
 
@@ -331,10 +331,10 @@ CoMLiSI is distributed under the ***GNU General Public License v3***. See [`LICE
 
 
 <!-- Shields.io badges. You can a comprehensive list with many more badges at: https://github.com/inttter/md-badges -->
-[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
+<!-- [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff)](#)
 [![R](https://img.shields.io/badge/R-%23276DC3.svg?logo=r&logoColor=white)](#)
 [![No AI](https://custom-icon-badges.demolab.com/badge/No%20AI-2f2f2f?logo=non-ai&logoColor=white)](#)
-[![GPLv3](https://img.shields.io/badge/GPLv3-FFFFFF)](#)
+[![GPLv3](https://img.shields.io/badge/GPLv3-FFFFFF)](#) -->
 
 [Next.js]: https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white
 [Next-url]: https://nextjs.org/
